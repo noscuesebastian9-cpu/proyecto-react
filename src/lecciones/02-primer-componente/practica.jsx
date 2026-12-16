@@ -1,3 +1,4 @@
+
 import { StrictMode } from 'react'
 import { createRoot } from 'react-dom/client'
 import { Leccion } from "./Leccion.jsx"
@@ -9,4 +10,3 @@ createRoot(document.getElementById('root')).render(
         <Leccion/>
     </StrictMode>,
 )
-
